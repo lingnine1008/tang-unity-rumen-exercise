@@ -1,0 +1,446 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unity\\projects\\first_exercise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|d:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\ui\\winpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\ui\\winpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|d:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\endpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\endpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\monsterobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\monsterobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\tankbaseobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\tankbaseobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\reward\\propreward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\reward\\propreward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\weapon\\weaponobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\weapon\\weaponobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\playerobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\playerobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\monstertower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\monstertower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\weapon\\bulletobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\weapon\\bulletobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\autodestroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\autodestroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\cubeobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\cubeobj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\reward\\weaponreward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\reward\\weaponreward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\ui\\gamepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\ui\\gamepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\cameramove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\object\\cameramove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\ui\\quitpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\gamescene\\ui\\quitpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\settingpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\settingpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\rankpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\rankpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\beginpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\beginpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\playerprefsdatamgr\\playerprefsdatamgr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\playerprefsdatamgr\\playerprefsdatamgr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\rotate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\rotate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\data\\musicdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\data\\musicdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\bkmusic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\bkmusic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\data\\rankinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\data\\rankinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\data\\gamedatamgr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\data\\gamedatamgr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|D:\\unity\\projects\\first_exercise\\assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\basepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFA2FF9-EA89-4C0E-608A-397E11A09324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\game\\beginscene\\basepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Rotate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Rotate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WinPanel.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\WinPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\WinPanel.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\WinPanel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\WinPanel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:25:18.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EndPoint.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\EndPoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\EndPoint.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\EndPoint.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\EndPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:11:06.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MonsterObj.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\MonsterObj.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\MonsterObj.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\MonsterObj.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\MonsterObj.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAwJIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T06:11:18.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MonsterTower.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\MonsterTower.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\MonsterTower.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\MonsterTower.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\MonsterTower.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T04:10:12.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PropReward.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Reward\\PropReward.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Reward\\PropReward.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Reward\\PropReward.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Reward\\PropReward.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T02:45:09.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeaponObj.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Weapon\\WeaponObj.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Weapon\\WeaponObj.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Weapon\\WeaponObj.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Weapon\\WeaponObj.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:57:45.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerObj.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\PlayerObj.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\PlayerObj.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\PlayerObj.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\PlayerObj.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowFkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:44:48.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TankBaseObj.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\TankBaseObj.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\TankBaseObj.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\TankBaseObj.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\TankBaseObj.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAEAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:33:21.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GamePanel.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\GamePanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\GamePanel.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\GamePanel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\GamePanel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwC4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T02:20:37.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BulletObj.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Weapon\\BulletObj.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Weapon\\BulletObj.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Weapon\\BulletObj.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Weapon\\BulletObj.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwDIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:34:24.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CubeObj.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\CubeObj.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\CubeObj.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\CubeObj.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\CubeObj.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T03:15:24.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AutoDestroy.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\AutoDestroy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\AutoDestroy.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\AutoDestroy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\AutoDestroy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T14:35:46.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeaponReward.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Reward\\WeaponReward.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Reward\\WeaponReward.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Reward\\WeaponReward.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Reward\\WeaponReward.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T13:46:09.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CameraMove.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\CameraMove.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\CameraMove.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\CameraMove.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\Object\\CameraMove.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:35:42.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuitPanel.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\QuitPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\QuitPanel.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\QuitPanel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\GameScene\\UI\\QuitPanel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T03:14:49.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BKMusic.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BKMusic.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BKMusic.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BKMusic.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BKMusic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:11:22.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RankInfo.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\RankInfo.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\RankInfo.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\RankInfo.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\RankInfo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T10:29:49.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RankPanel.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\RankPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\RankPanel.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\RankPanel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\RankPanel.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwE8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:40:10.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MusicData.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\MusicData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\MusicData.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\MusicData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\MusicData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T04:05:15.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SettingPanel.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\SettingPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\SettingPanel.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\SettingPanel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\SettingPanel.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAYwE4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T03:12:58.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Rotate.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\Rotate.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\Rotate.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\Rotate.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\Rotate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T14:40:43.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PlayerPrefsDataMgr.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\PlayerPrefsDataMgr\\PlayerPrefsDataMgr.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\PlayerPrefsDataMgr\\PlayerPrefsDataMgr.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\PlayerPrefsDataMgr\\PlayerPrefsDataMgr.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\PlayerPrefsDataMgr\\PlayerPrefsDataMgr.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T14:40:53.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BeginPanel.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BeginPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BeginPanel.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BeginPanel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BeginPanel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:45:01.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GameDataMgr.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\GameDataMgr.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\GameDataMgr.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\GameDataMgr.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Data\\GameDataMgr.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T04:09:49.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BasePanel.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BasePanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BasePanel.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BasePanel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\BeginScene\\BasePanel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T14:57:28.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Rotate.cs",
+              "DocumentMoniker": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Rotate.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Rotate.cs",
+              "ToolTip": "D:\\unity\\projects\\first_exercise\\Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Rotate.cs",
+              "RelativeToolTip": "Assets\\Scripts\\\u5B9E\u8DF5\u5C0F\u9879\u76EE\\Game\\Rotate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T13:51:46.502Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
